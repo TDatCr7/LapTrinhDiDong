@@ -1,0 +1,48 @@
+name: flutter_movie_app
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  qr_flutter: ^4.1.0
+  url_launcher: ^6.3.2
+
+  webview_flutter: ^4.8.0
+  google_sign_in: ^6.2.1
+  # UI cơ bản
+  cupertino_icons: ^1.0.8
+  carousel_slider: ^5.0.0
+
+  # Gọi API HTTP
+  http: ^1.5.0
+
+  # Lưu JWT token cục bộ (ví dụ: access_token)
+  shared_preferences: ^2.3.2
+
+  # Hỗ trợ điều hướng & quản lý trạng thái đơn giản
+  get: ^4.6.6
+
+  # Hiển thị snackbar, loading, toast
+  fluttertoast: ^8.2.5
+
+  # Mã hóa / giải mã JWT (nếu muốn kiểm tra token)
+  jwt_decoder: ^2.0.1
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
